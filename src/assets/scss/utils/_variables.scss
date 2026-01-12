@@ -1,0 +1,25 @@
+/* Font families */
+$font-primary: "Overpass", sans-serif;
+$font-secondary: "Ubuntu", sans-serif;
+
+/* Font weights */
+$fw-light: 300;
+$fw-regular: 400;
+$fw-medium: 500;
+$fw-semibold: 600;
+$fw-bold: 700;
+
+/* Colors — Primary */
+$red-500: hsl(356, 100%, 66%);
+$red-400: hsl(355, 100%, 74%);
+$blue-900: hsl(208, 49%, 24%);
+
+/* Colors — Neutral */
+$white: hsl(0, 100%, 100%);
+$gray-600: hsl(207, 13%, 34%);
+$gray-900: hsl(240, 10%, 16%);
+
+/* Gradients */
+$gradient-nav: linear-gradient(135deg, hsl(13, 100%, 72%), hsl(353, 100%, 62%));
+
+$gradient-body: linear-gradient(180deg, hsl(237, 17%, 21%), hsl(237, 23%, 31%));

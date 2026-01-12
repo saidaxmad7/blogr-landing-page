@@ -1,0 +1,47 @@
+.state {
+    margin-top: 44px;
+    background: $gradient-body;
+    border-bottom-left-radius: 80px;
+    border-top-right-radius: 80px;
+    padding-bottom: 30px;
+
+    &-card {
+        @include flex(center, none);
+        column-gap: 16px;
+
+        @include md(1020) {
+            flex-direction: column;
+        }
+    }
+
+    &-img {
+        width: 30%;
+
+        @include md(1020) {
+            width: 100%;
+        }
+
+        img {
+            width: 100%;
+            height: 100%;
+        }
+    }
+
+    &-texts {
+        width: 70%;
+    }
+
+    &-title {
+        color: $white;
+        font-size: 36px;
+        margin-bottom: 24px;
+
+        @include md(754) {
+            font-size: 32px;
+        }
+    }
+
+    &-subtitle {
+        color: #eae2e2;
+    }
+}
